@@ -1,0 +1,26 @@
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body{
+    background-color: black
+}
+
+h1{
+    color: rgb(186, 152, 50);
+}
+h2{
+    color: rgb(199, 166, 49);
+}
+h3{
+    color: rgb(206, 172, 61);
+}
+h4{
+    color: rgb(206, 167, 39)
+}
+p{
+    color: rgb(234, 223, 177);
+}
+.imagen{
+    margin-left: 60px;
+}
